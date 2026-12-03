@@ -5,7 +5,7 @@ until its lifecycle draws the surface. Each is a screenshot of the surface
 itself, at twice its canvas size. Linked from the surfaces' Image objects
 by their raw URL:
 
-    https://raw.githubusercontent.com/adamlilienfeldt/soundflow-surface-images/main/<name>.png
+    https://raw.githubusercontent.com/adamlilienfeldt/soundflow-surface-images/main/<name>.png?v=<n>
 
 | Image | Surface | Canvas |
 |---|---|---|
@@ -13,4 +13,6 @@ by their raw URL:
 | `console-mini.png` | Console mini | 236 × 748 |
 | `markers-settings.png` | Marker settings | 880 × 760 |
 
-Keep file names stable: the surfaces link to them.
+Keep file names stable: the surfaces link to them. SoundFlow caches an
+image by its URL, so the surfaces link with a version (`<name>.png?v=2`):
+raise it in the Surface Editor when an image changes.
