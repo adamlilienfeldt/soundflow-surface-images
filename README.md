@@ -12,6 +12,7 @@ by their raw URL:
 | `console.png` | Console | 1366 × 1024 |
 | `console-mini.png` | Console mini | 236 × 748 |
 | `markers-settings.png` | Marker settings | 880 × 760 |
+| `groups.png` | Groups | 300 × 660 |
 
 Keep file names stable: the surfaces link to them. SoundFlow caches an
 image by its URL, so the surfaces link with a version (`<name>.png?v=2`):
