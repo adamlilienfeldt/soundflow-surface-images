@@ -14,6 +14,12 @@ by their raw URL:
 | `markers-settings.png` | Marker settings | 880 × 760 |
 | `groups.png` | Groups | 300 × 660 |
 
+Deck key images (a key's `iconUrl`, 144 × 144):
+
+| Image | Key |
+|---|---|
+| `groups-surface-key.png` | Groups deck: SURFACE (opens the Groups surface) |
+
 Keep file names stable: the surfaces link to them. SoundFlow caches an
 image by its URL, so the surfaces link with a version (`<name>.png?v=2`):
 raise it in the Surface Editor when an image changes.
